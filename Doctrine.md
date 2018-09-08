@@ -1,5 +1,6 @@
 
 
+
 # Comandos
 
 **Instalando:** `composer req doctrine maker`
@@ -7,11 +8,10 @@
 **Criando entidades:** `php bin/console make:entity Produto`
 
 **Migrations:**
-*     php bin/console doctrine:migrations:diff
-	* Cria um arquivo de migração 
 
-*     php bin/console doctrine:migrations:migrate
-	* Cria as tabelas no banco de dados.
+ - Criar um arquivo de migração:  `php bin/console doctrine:migrations:diff` 
+- Cria as tabelas no banco de dados:  `php bin/console doctrine:migrations:migrate`
+
 
 Para realizar alguma ação com o banco de dados (ex: CRUD), temo que utilizar o método **getManager**
 
