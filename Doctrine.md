@@ -10,7 +10,7 @@
 **Migrations:**
 
  - Criar um arquivo de migração:  `php bin/console doctrine:migrations:diff` 
-- Cria as tabelas no banco de dados:  `php bin/console doctrine:migrations:migrate`
+ - Criar as tabelas no banco de dados:  `php bin/console doctrine:migrations:migrate`
 
 
 Para realizar alguma ação com o banco de dados (ex: CRUD), temo que utilizar o método **getManager**
