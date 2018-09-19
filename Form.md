@@ -1,0 +1,1 @@
+Criar um formulário via terminal: php bin/console make:form ProdutoType
